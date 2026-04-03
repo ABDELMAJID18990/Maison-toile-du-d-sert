@@ -1,0 +1,6 @@
+projectKey=mon-projet-backend
+serverUrl=http://localhost:9000
+serverVersion=25.11.0.114957
+dashboardUrl=http://localhost:9000/dashboard?id=mon-projet-backend
+ceTaskId=37f86ffa-61af-4026-aa3d-a3e0d0d28cd6
+ceTaskUrl=http://localhost:9000/api/ce/task?id=37f86ffa-61af-4026-aa3d-a3e0d0d28cd6
