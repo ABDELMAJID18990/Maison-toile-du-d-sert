@@ -5,6 +5,7 @@ import toast from "react-hot-toast";
 import { register } from "../features/auth/authSlice";
 import Button from "../components/ui/Button";
 import Input from "../components/ui/Input";
+import image from "../../public/registre image.JPG"; 
 
 
 const RegisterPage = () => {
@@ -120,7 +121,7 @@ const RegisterPage = () => {
         {/* COLONNE Gauche : Image */}
         <div className="relative md:w-1/2 hidden md:block">
           <img
-            src="/" // L'image du désert
+            src={image} 
             alt="Désert"
             className="w-full h-full object-cover rounded-l-3xl"
           />

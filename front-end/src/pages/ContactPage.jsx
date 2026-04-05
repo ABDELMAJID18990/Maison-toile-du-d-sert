@@ -1,5 +1,6 @@
-import React from "react";
 import { MapPin, Phone, Mail, MessageCircle } from "lucide-react";
+import image from "../../public/contact image.JPG";
+
 
 const ContactPage = () => {
   const whatsappNumber = "212630518984"; // Ton numéro
@@ -39,9 +40,9 @@ const ContactPage = () => {
                   <div>
                     <h4 className="font-bold text-lg">Adresse</h4>
                     <p className="text-white/70 mt-1">
-                      KSAR Hassi Labied
+                      Tighmert oasis 81000
                       <br />
-                      Merzouga, Maroc
+                      proche de Kasbah Caravansérail de Tighmert
                     </p>
                   </div>
                 </div>
@@ -87,7 +88,7 @@ const ContactPage = () => {
               Pour l'instant, on met une belle image de localisation.
             */}
             <img
-              src="https://images.unsplash.com/photo-1489524097010-062e21b7a2d3" // Image de carte/désert
+              src={image}
               alt="Localisation"
               className="absolute inset-0 w-full h-full object-cover"
             />

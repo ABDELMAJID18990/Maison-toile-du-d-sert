@@ -5,7 +5,9 @@ import { Link } from "react-router-dom";
 import { fetchAccommodations } from "../features/rooms/accommodationsSlice";
 import { fetchActivities } from "../features/activities/activitiesSlice";
 
-import { RoomCardSkeleton, RoomCard } from "../features/rooms/RoomCard";
+import { RoomCardSkeleton} from "../features/rooms/RoomCard";
+import RoomCard from "../features/rooms/RoomCard";
+
 import ActivityCard from "../components/shared/ActivityCard";
 import LoadingSpinner from "../components/ui/LoadingSpinner";
 
@@ -59,7 +61,7 @@ function HomePage() {
           </p>
 
           <div className="flex flex-col md:flex-row gap-4">
-            
+            <a
               href="#chambres"
               className="px-8 py-3 bg-white text-dark font-bold rounded-full hover:bg-gray-100 transition-colors duration-300 shadow-lg"
             >
